@@ -1,0 +1,6 @@
+Cleaned String: amanaplanacanalpanama
+Output for Test Case 1: true
+Cleaned String: raceacar
+Output for Test Case 2: false
+Cleaned String: 
+Output for Test Case 3: true
